@@ -6,10 +6,10 @@ public class Main {
 
         System.out.println("=== Kalkulator Penjumlahan ===");
 
-        System.out.print("Masukkan angka pertama: ");
+        System.out.print("Masukkan angka : ");
         double angka1 = input.nextDouble();
 
-        System.out.print("Masukkan angka kedua: ");
+        System.out.print("Masukkan angka: ");
         double angka2 = input.nextDouble();
 
         double hasil = angka1 + angka2;
